@@ -45,3 +45,7 @@ Times are US Central, taken from the commit that holds the work.
 **2:05 PM** Moving around did not feel good enough, so the player got a mount, and half of the detail we had drawn into the ground was thrown out again so that you can see where you are going:
 
 ![Good boy](assets/2027-01-01-wolf.webp)
+
+**2:42 PM** Too much of a night went into running around and repairing things. Now the crews look after their own weapons, and the player gets to do the shooting:
+
+![Every shot is counted](assets/2027-01-01-by-hand.webp)
