@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<header>
+<a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+<nav aria-label="Pages">
+<a href="{{ '/devlog.html' | relative_url }}"{% if page.title == 'Devlog' %} aria-current="page"{% endif %}>Devlog</a>
+<a href="{{ '/timeline.html' | relative_url }}"{% if page.title == 'Timeline' %} aria-current="page"{% endif %}>Timeline</a>
+<a href="{{ '/credits.html' | relative_url }}"{% if page.title == 'Credits and AI use' %} aria-current="page"{% endif %}>Credits and AI use</a>
+</nav>
+</header>
+<main>
+{{ content }}
+</main>
+<footer>Page built by GitHub on {{ site.time | date: "%Y-%m-%d %H:%M UTC" }}. <a href="https://github.com/AirCapitalDigital/valhalla-is-dead-log/commits/main">History of this page</a></footer>
+</body>
+</html>

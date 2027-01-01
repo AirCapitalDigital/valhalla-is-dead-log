@@ -1,0 +1,11 @@
+---
+layout: default
+title: Devlog
+---
+# Devlog
+
+Times are US Central.
+
+## January 1, 2027
+
+The project was set up this morning: an empty Godot 4.7 project, the repositories, this page and the build scripts. Nothing of the game itself exists yet. The design document comes next.
