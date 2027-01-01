@@ -53,3 +53,5 @@ Times are US Central, taken from the commit that holds the work.
 **3:00 PM** You could ride through a hundred thousand dead and they politely made room. Not any more: now they drag you down, and you have to fight your way through.
 
 ![Landing](assets/2027-01-01-leap.webp)
+
+**3:42 PM** The big weapons on the city's edge can now be improved, and the player can raise three squads and send them out at night: warriors, archers and berserkers.
