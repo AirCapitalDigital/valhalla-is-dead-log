@@ -12,7 +12,7 @@ Everything used to make the game, added on the day it is first used.
 | --- | --- | --- | --- |
 | 2027-01-01 | Claude Code | Claude Opus 5.6 | Project setup, scripts, this page, and the game's code and art so far |
 | 2027-01-01 | Claude Code | Claude Fable 5.2 | Questions for the design document, making the browser version faster |
-| 2027-01-01 | Codex CLI | GPT-6.3-Astra | Art direction advice, touch controls, some models |
+| 2027-01-01 | Codex CLI | GPT-6.3-Astra | Art direction advice, touch controls, some models, the interface |
 | 2027-01-01 | Antigravity CLI | Gemini Neon | Sounds |
 
 ## Engine and software

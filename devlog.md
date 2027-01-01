@@ -29,3 +29,5 @@ Times are US Central, taken from the commit that holds the work.
 **11:12 AM** The game got its own clock: a run now has a beginning, a middle and an end, and there is a reason to leave safety.
 
 **12:29 PM** The weapons were redrawn to fit their world, the browser version got faster, and no two nights look the same any more.
+
+**12:34 PM** The game got a title screen, menus, settings and a proper interface.
