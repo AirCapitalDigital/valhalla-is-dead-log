@@ -37,3 +37,7 @@ Times are US Central, taken from the commit that holds the work.
 ![Wooden gears taller than houses](assets/2027-01-01-gears.webp)
 
 ![Somebody still has to grow the cabbages](assets/2027-01-01-garden.webp)
+
+**1:19 PM** The middle of the city was torn out and replaced with something that moves. It is by far the heaviest thing in the game, and the player has to plan around its weight. One of its teeth is about as tall as a house:
+
+![One of the gears that turn it](assets/2027-01-01-drive.webp)
