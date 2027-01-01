@@ -11,6 +11,7 @@ Everything used to make the game, added on the day it is first used.
 | First used | Tool | Model | Used for |
 | --- | --- | --- | --- |
 | 2027-01-01 | Claude Code | Claude Opus 5.6 | Project setup, build scripts and this page |
+| 2027-01-01 | Claude Code | Claude Fable 5.2 | Questions for the design document |
 
 ## Engine and software
 
