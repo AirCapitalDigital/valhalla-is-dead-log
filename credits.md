@@ -12,7 +12,7 @@ Everything used to make the game, added on the day it is first used.
 | --- | --- | --- | --- |
 | 2027-01-01 | Claude Code | Claude Opus 5.6 | Project setup, scripts, this page, and the game's code and art so far |
 | 2027-01-01 | Claude Code | Claude Fable 5.2 | Questions for the design document, making the browser version faster |
-| 2027-01-01 | Codex CLI | GPT-6.3-Astra | Art direction advice, touch controls, some models, the interface |
+| 2027-01-01 | Codex CLI | GPT-6.3-Astra | Art direction advice, touch controls, some models, the interface, machinery |
 | 2027-01-01 | Antigravity CLI | Gemini Neon | Sounds |
 
 ## Engine and software
@@ -36,7 +36,7 @@ Art, fonts, music, sounds and models, whether made by hand, generated or from a 
 
 | Added | Asset | Made by or source | How it was made | License |
 | --- | --- | --- | --- | --- |
-| 2027-01-01 | Models | Made for this game with Claude Opus 5.6 | The AI wrote code that draws them voxel by voxel | Ours |
+| 2027-01-01 | Models | Made for this game with Claude Opus 5.6 and GPT-6.3-Astra | The AI wrote code that draws them voxel by voxel | Ours |
 | 2027-01-01 | Sound effects | Made for this game with Claude Opus 5.6 | The AI wrote code that builds them from noise and sine waves, with no recordings | Ours |
 | 2027-01-01 | Weather, sea and some other sounds | Made for this game with Gemini Neon | The AI wrote code that builds them from noise and waves, with no recordings | Ours |
 

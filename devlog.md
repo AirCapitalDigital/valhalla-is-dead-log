@@ -31,3 +31,9 @@ Times are US Central, taken from the commit that holds the work.
 **12:29 PM** The weapons were redrawn to fit their world, the browser version got faster, and no two nights look the same any more.
 
 **12:34 PM** The game got a title screen, menus, settings and a proper interface.
+
+**12:58 PM** The biggest redraw yet: the place our people live was rebuilt from the ground up, by three AI artists working at the same time. Two small corners of it:
+
+![Wooden gears taller than houses](assets/2027-01-01-gears.webp)
+
+![Somebody still has to grow the cabbages](assets/2027-01-01-garden.webp)
