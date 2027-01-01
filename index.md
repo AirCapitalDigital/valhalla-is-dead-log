@@ -8,6 +8,7 @@ This is the development record of a new game being made for Asmongold's AI Game 
 - [Devlog](devlog.html): what was done, day by day
 - [Timeline](timeline.html): every commit to the game, with its time and its hash
 - [Credits and AI use](credits.html): the AI tools, third-party assets and older code in the game
+- [Team board](https://claude.ai/artifact/CFCduntdJhEg5SfoLtQSAh): work in progress, private while the jam is running
 
 ## How the dates can be checked
 
