@@ -23,6 +23,7 @@ Everything used to make the game, added on the day it is first used.
 | 2027-01-01 | OpenTimestamps client | | Proof of dates | LGPL-3.0 |
 | 2027-01-01 | godot-cpp | 4.5 | Connects our C++ code to Godot | MIT |
 | 2027-01-01 | CMake and GCC | | Building the C++ code | BSD-3-Clause, GPL-3.0 |
+| 2027-01-01 | Zig | 0.14.1 | Building the C++ code for Windows | MIT |
 | 2027-01-01 | uv, NumPy and Pillow | | Running the art scripts | MIT or Apache-2.0, BSD-3-Clause, MIT-CMU |
 
 ## Assets
