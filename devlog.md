@@ -41,3 +41,7 @@ Times are US Central, taken from the commit that holds the work.
 **1:19 PM** The middle of the city was torn out and replaced with something that moves. It is by far the heaviest thing in the game, and the player has to plan around its weight. Every tooth on it is as tall as a person:
 
 ![One of the gears that turn it](assets/2027-01-01-drive.webp)
+
+**2:05 PM** Moving around did not feel good enough, so the player got a mount, and half of the detail we had drawn into the ground was thrown out again so that you can see where you are going:
+
+![Good boy](assets/2027-01-01-wolf.webp)
