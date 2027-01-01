@@ -10,7 +10,7 @@ Everything used to make the game, added on the day it is first used.
 
 | First used | Tool | Model | Used for |
 | --- | --- | --- | --- |
-| 2027-01-01 | Claude Code | Claude Opus 5.6 | Project setup, build scripts and this page |
+| 2027-01-01 | Claude Code | Claude Opus 5.6 | Project setup, scripts, this page, and the code and art of the first technical test |
 | 2027-01-01 | Claude Code | Claude Fable 5.2 | Questions for the design document |
 
 ## Engine and software
@@ -21,13 +21,17 @@ Everything used to make the game, added on the day it is first used.
 | 2027-01-01 | Git and GitHub | | Version history and this page | |
 | 2027-01-01 | Python | 3.14.10 | Project scripts | PSF |
 | 2027-01-01 | OpenTimestamps client | | Proof of dates | LGPL-3.0 |
+| 2027-01-01 | godot-cpp | 4.5 | Connects our C++ code to Godot | MIT |
+| 2027-01-01 | CMake and GCC | | Building the C++ code | BSD-3-Clause, GPL-3.0 |
+| 2027-01-01 | uv, NumPy and Pillow | | Running the art scripts | MIT or Apache-2.0, BSD-3-Clause, MIT-CMU |
 
 ## Assets
 
-Art, fonts, music, sounds and models, whether made by hand, generated or from a third party. None yet.
+Art, fonts, music, sounds and models, whether made by hand, generated or from a third party.
 
 | Added | Asset | Made by or source | How it was made | License |
 | --- | --- | --- | --- | --- |
+| 2027-01-01 | Test models | Made for this game with Claude Opus 5.6 | The AI wrote code that draws them voxel by voxel | Ours |
 
 ## Reused from earlier projects
 
