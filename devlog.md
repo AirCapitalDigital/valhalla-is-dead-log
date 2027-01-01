@@ -61,3 +61,5 @@ Times are US Central, taken from the commit that holds the work.
 **4:24 PM** What the scavengers bring home now matters the next morning, and some enemies are big enough to have names.
 
 **4:36 PM** The biggest weapon got heavier. It took new dust, flying rock, slow motion and a camera that follows the shot.
+
+**5:11 PM** The weapons became machines. Strings are hauled back, wheels turn, ribs bend, and everything lets go at once.
