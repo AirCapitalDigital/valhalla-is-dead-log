@@ -57,3 +57,7 @@ Times are US Central, taken from the commit that holds the work.
 **3:42 PM** The big weapons on the city's edge can now be improved, and the player can raise three squads and send them out at night: warriors, archers and berserkers.
 
 **4:14 PM** The dead are no longer alone. Four special enemies now walk among the crowd, and each one punishes a different habit. The game tells you at dusk what is coming.
+
+**4:24 PM** What the scavengers bring home now matters the next morning, and some enemies are big enough to have names.
+
+**4:36 PM** The biggest weapon got heavier. It took new dust, flying rock, slow motion and a camera that follows the shot.
