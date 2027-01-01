@@ -10,7 +10,7 @@ Everything used to make the game, added on the day it is first used.
 
 | First used | Tool | Model | Used for |
 | --- | --- | --- | --- |
-| 2027-01-01 | Claude Code | Claude Opus 5.6 | Project setup, scripts, this page, and the code and art of the first technical test |
+| 2027-01-01 | Claude Code | Claude Opus 5.6 | Project setup, scripts, this page, and the game's code and art so far |
 | 2027-01-01 | Claude Code | Claude Fable 5.2 | Questions for the design document |
 
 ## Engine and software
@@ -33,7 +33,7 @@ Art, fonts, music, sounds and models, whether made by hand, generated or from a 
 
 | Added | Asset | Made by or source | How it was made | License |
 | --- | --- | --- | --- | --- |
-| 2027-01-01 | Test models | Made for this game with Claude Opus 5.6 | The AI wrote code that draws them voxel by voxel | Ours |
+| 2027-01-01 | Models | Made for this game with Claude Opus 5.6 | The AI wrote code that draws them voxel by voxel | Ours |
 
 ## Reused from earlier projects
 
