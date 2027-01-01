@@ -19,6 +19,6 @@ Commit dates come from the developer's own computer. The independent dates are G
 
 Each update also stamps the newest commit hash into the Bitcoin blockchain with [OpenTimestamps](https://opentimestamps.org), which nobody can backdate. The proofs are in the [stamps folder](https://github.com/AirCapitalDigital/valhalla-is-dead-log/tree/main/stamps), and a new one takes some hours to be confirmed.
 
-The prompts given to AI tools are archived with their times in the private repository.
+The most important prompts given to AI tools are kept with their times in the private repository.
 
 Jam organizers can ask for access to the private repository to compare the two.
