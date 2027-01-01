@@ -55,3 +55,5 @@ Times are US Central, taken from the commit that holds the work.
 ![Landing](assets/2027-01-01-leap.webp)
 
 **3:42 PM** The big weapons on the city's edge can now be improved, and the player can raise three squads and send them out at night: warriors, archers and berserkers.
+
+**4:14 PM** The dead are no longer alone. Four special enemies now walk among the crowd, and each one punishes a different habit. The game tells you at dusk what is coming.
