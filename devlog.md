@@ -11,3 +11,5 @@ Times are US Central.
 The project was set up this morning: an empty Godot 4.7 project, the repositories, this page and the build scripts. Nothing of the game itself exists yet. The design document comes next.
 
 Later that morning the design document was started, and the first technical test ran: a throwaway scene that measures how much the engine can draw at once. By mid-morning that test had become the first playable piece of the game, with a player character to control.
+
+Before ten the game made its first sounds, and it has one weapon that is far too big.
