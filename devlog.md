@@ -27,3 +27,5 @@ Times are US Central, taken from the commit that holds the work.
 **10:53 AM** The game ran in a web browser for the first time, with touch controls, and the weather got its sounds.
 
 **11:12 AM** The game got its own clock: a run now has a beginning, a middle and an end, and there is a reason to leave safety.
+
+**12:29 PM** The weapons were redrawn to fit their world, the browser version got faster, and no two nights look the same any more.
