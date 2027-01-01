@@ -14,6 +14,7 @@ Everything used to make the game, added on the day it is first used.
 | 2027-01-01 | Claude Code | Claude Fable 5.2 | Questions for the design document, making the browser version faster |
 | 2027-01-01 | Codex CLI | GPT-6.3-Astra | Art direction advice, touch controls, some models, the interface, machinery |
 | 2027-01-01 | Antigravity CLI | Gemini Neon | Sounds |
+| 2027-01-01 | Gemini website | Lyria (chosen through Gemini Helium) | Percussion tracks that the heavy sounds are cut from |
 
 ## Engine and software
 
@@ -38,6 +39,7 @@ Art, fonts, music, sounds and models, whether made by hand, generated or from a 
 | --- | --- | --- | --- | --- |
 | 2027-01-01 | Models | Made for this game with Claude Opus 5.6 and GPT-6.3-Astra | The AI wrote code that draws them voxel by voxel | Ours |
 | 2027-01-01 | Sound effects | Made for this game with Claude Opus 5.6 | The AI wrote code that builds them from noise and sine waves, with no recordings | Ours |
+| 2027-01-01 | Weapon, impact and giant sounds | Made for this game with Gemini's Lyria | Cut and shaped from generated percussion tracks by our own script | Generated for us under Google's terms |
 | 2027-01-01 | Weather, sea and some other sounds | Made for this game with Gemini Neon | The AI wrote code that builds them from noise and waves, with no recordings | Ours |
 
 ## Reused from earlier projects
