@@ -15,3 +15,5 @@ Later that morning the design document was started, and the first technical test
 Before ten the game made its first sounds, and it has one weapon that is far too big.
 
 By mid-morning the first colors and shapes were thrown out and redrawn to a proper art direction.
+
+Then the shapes were redrawn once more, much bigger. The game also got changing light and weather, and a recorder that notes which part of the code was running whenever it stutters or crashes.

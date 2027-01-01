@@ -12,7 +12,8 @@ Everything used to make the game, added on the day it is first used.
 | --- | --- | --- | --- |
 | 2027-01-01 | Claude Code | Claude Opus 5.6 | Project setup, scripts, this page, and the game's code and art so far |
 | 2027-01-01 | Claude Code | Claude Fable 5.2 | Questions for the design document |
-| 2027-01-01 | Codex CLI | GPT-6.3-Astra | Art direction advice |
+| 2027-01-01 | Codex CLI | GPT-6.3-Astra | Art direction advice, touch controls |
+| 2027-01-01 | Antigravity CLI | Gemini Neon | Weather sounds |
 
 ## Engine and software
 
@@ -26,6 +27,7 @@ Everything used to make the game, added on the day it is first used.
 | 2027-01-01 | CMake and GCC | | Building the C++ code | BSD-3-Clause, GPL-3.0 |
 | 2027-01-01 | FFmpeg | | Shrinking test recordings | LGPL-2.1, GPL-2.0 |
 | 2027-01-01 | Zig | 0.14.1 | Building the C++ code for Windows | MIT |
+| 2027-01-01 | Emscripten | 4.0.20 | Building the C++ code for browsers | MIT |
 | 2027-01-01 | uv, NumPy, SciPy and Pillow | | Running the art and sound scripts | MIT or Apache-2.0, BSD-3-Clause, BSD-3-Clause, MIT-CMU |
 
 ## Assets
@@ -36,6 +38,7 @@ Art, fonts, music, sounds and models, whether made by hand, generated or from a 
 | --- | --- | --- | --- | --- |
 | 2027-01-01 | Models | Made for this game with Claude Opus 5.6 | The AI wrote code that draws them voxel by voxel | Ours |
 | 2027-01-01 | Sound effects | Made for this game with Claude Opus 5.6 | The AI wrote code that builds them from noise and sine waves, with no recordings | Ours |
+| 2027-01-01 | Weather and sea sounds | Made for this game with Gemini Neon | The AI wrote code that builds them from noise and waves, with no recordings | Ours |
 
 ## Reused from earlier projects
 
