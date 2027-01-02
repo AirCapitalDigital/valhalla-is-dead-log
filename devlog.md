@@ -63,3 +63,13 @@ Times are US Central, taken from the commit that holds the work.
 **4:36 PM** The biggest weapon got heavier. It took new dust, flying rock, slow motion and a camera that follows the shot.
 
 **5:11 PM** The weapons became machines. Strings are hauled back, wheels turn, ribs bend, and everything lets go at once.
+
+**5:32 PM** Everything grew. The city now stands on a cliff, the field around it is four times as large, and there are 250,000 dead on it instead of 100,000. They no longer stop at the wall: they climb over each other until they reach the top.
+
+**5:47 PM** The heavy sounds were made again with Google's Lyria. We asked it for a few single blows with silence between them, and cut the game's sounds out of those. When something huge goes off, the small sounds step back for a moment.
+
+**6:06 PM** War horns, made the same way. One of them you will not want to hear.
+
+**6:42 PM** A quarter of a million dead were too much for the computer: 41 to 57 frames a second. One AI rewrote how the crowd moves while another checked its work, three rounds of it. The same views now run at 111 to 144, with every one of the dead still there.
+
+**6:50 PM** The people on the wall got an answer to the climbing. It is heavy, it is hot, and it has to be earned.
