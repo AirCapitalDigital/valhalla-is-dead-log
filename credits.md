@@ -40,6 +40,7 @@ Art, fonts, music, sounds and models, whether made by hand, generated or from a 
 | 2027-01-01 | Models | Made for this game with Claude Opus 5.6 and GPT-6.3-Astra | The AI wrote code that draws them voxel by voxel | Ours |
 | 2027-01-01 | Sound effects | Made for this game with Claude Opus 5.6 | The AI wrote code that builds them from noise and sine waves, with no recordings | Ours |
 | 2027-01-01 | Weapon, machine, impact, giant and horn sounds | Made for this game with Gemini's Lyria | Cut and shaped from generated percussion tracks by our own script | Generated for us under Google's terms |
+| 2027-01-01 | Night music | Made for this game with Gemini's Lyria | Shortened and looped by our own script | Generated for us under Google's terms |
 | 2027-01-01 | Weather, sea and some other sounds | Made for this game with Gemini Neon | The AI wrote code that builds them from noise and waves, with no recordings | Ours |
 
 ## Reused from earlier projects

@@ -73,3 +73,5 @@ Times are US Central, taken from the commit that holds the work.
 **6:42 PM** A quarter of a million dead were too much for the computer: 41 to 57 frames a second. One AI rewrote how the crowd moves while another checked its work, three rounds of it. The same views now run at 111 to 144, with every one of the dead still there.
 
 **6:50 PM** The people on the wall got an answer to the climbing. It is heavy, it is hot, and it has to be earned.
+
+**7:08 PM** The nights have music now, also made with Lyria: one low note, a few soft drums and a lot of cold. And because the dead climb, every night had to be balanced again. The test player now survives them, sometimes only just.
