@@ -77,3 +77,5 @@ Times are US Central, taken from the commit that holds the work.
 **7:08 PM** The nights have music now, also made with Lyria: one low note, a few soft drums and a lot of cold. And because the dead climb, every night had to be balanced again. The test player now survives them, sometimes only just.
 
 **7:28 PM** Browsers have one core for the whole horde, so there the dead far from the city now take longer strides and look around less often. The first try left a visible ring in the crowd. The second does not.
+
+**8:54 PM** The sound was not good enough, so nearly all of it was made again. Explosions have layers now, machines creak and grind, and the dead have throats. The biggest change is silence: the whole battle sinks away just before the largest hit. An AI that can hear listened to every round and was not polite about the first one. The soft night music from earlier is gone. Drums and horns took its place.
